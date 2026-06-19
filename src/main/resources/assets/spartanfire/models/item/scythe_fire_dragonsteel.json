@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/fire_dragonsteel_scythe"
+	},
+	"parent": "spartanweaponry:item/scythe_wood"
+}

@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/ice_dragonsteel_dagger"
+	},
+	"parent": "spartanweaponry:item/dagger_wood"
+}

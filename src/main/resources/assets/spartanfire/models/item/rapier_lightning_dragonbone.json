@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/rapier_lightning_dragon"
+	},
+	"parent": "spartanweaponry:item/rapier_wood"
+}

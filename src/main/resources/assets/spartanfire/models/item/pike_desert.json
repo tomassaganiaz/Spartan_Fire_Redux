@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/pike_desert"
+	},
+	"parent": "spartanweaponry:item/pike_wood"
+}

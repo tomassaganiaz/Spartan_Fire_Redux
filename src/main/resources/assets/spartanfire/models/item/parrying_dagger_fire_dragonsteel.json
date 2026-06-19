@@ -1,0 +1,14 @@
+﻿{
+    "textures": {
+        "layer0": "spartanfire:items/fire_dragonsteel_parrying_dagger"
+    },
+    "parent": "spartanweaponry:item/parrying_dagger_wood",
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "spartanfire:item/parrying_dagger_fire_dragonsteel_blocking"
+        }
+    ]
+}

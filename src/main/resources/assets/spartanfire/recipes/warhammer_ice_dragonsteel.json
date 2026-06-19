@@ -1,0 +1,8 @@
+﻿{
+  "pattern": [" i ", "ii ", " h "],
+  "conditions": [],
+  "type": "minecraft:crafting_shaped",
+  "result": {"item": "spartanfire:warhammer_ice_dragonsteel"},
+  "key": {
+    "i": {"item": "iceandfire:dragonsteel_ice_ingot"},
+    "h": {"item": "spartanfire:witherbone_handle", "data": 0}}}

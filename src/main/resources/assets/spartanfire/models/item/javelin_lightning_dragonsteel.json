@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/lightning_dragonsteel_javelin"
+	},
+	"parent": "spartanweaponry:item/javelin_wood"
+}

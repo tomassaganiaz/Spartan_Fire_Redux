@@ -1,0 +1,6 @@
+﻿{
+    "textures": {
+        "layer0": "spartanfire:items/fire_dragonsteel_parrying_dagger"
+    },
+    "parent": "spartanweaponry:item/parrying_dagger_wood_blocking"
+}

@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/scythe_jungle"
+	},
+	"parent": "spartanweaponry:item/scythe_wood"
+}

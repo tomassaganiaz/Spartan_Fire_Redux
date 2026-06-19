@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/quarterstaff_jungle_venom"
+	},
+	"parent": "spartanweaponry:item/staff"
+}

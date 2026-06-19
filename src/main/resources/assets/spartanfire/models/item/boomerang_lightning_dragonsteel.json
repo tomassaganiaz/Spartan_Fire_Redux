@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/lightning_dragonsteel_boomerang"
+	},
+	"parent": "spartanweaponry:item/boomerang_wood"
+}

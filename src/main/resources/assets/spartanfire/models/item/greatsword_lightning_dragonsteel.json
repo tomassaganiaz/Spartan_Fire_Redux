@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/lightning_dragonsteel_greatsword"
+	},
+	"parent": "spartanweaponry:item/greatsword_wood"
+}

@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/ice_dragonsteel_throwing_knife"
+	},
+	"parent": "spartanweaponry:item/throwing_knife_wood"
+}

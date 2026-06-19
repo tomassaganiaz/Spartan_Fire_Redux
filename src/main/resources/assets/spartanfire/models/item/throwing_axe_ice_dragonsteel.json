@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/ice_dragonsteel_tomahawk"
+	},
+	"parent": "spartanweaponry:item/throwing_axe_wood"
+}

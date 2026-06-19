@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/ice_dragonsteel_warhammer"
+	},
+	"parent": "spartanweaponry:item/warhammer_wood"
+}

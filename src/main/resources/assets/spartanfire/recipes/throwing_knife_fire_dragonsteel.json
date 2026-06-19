@@ -1,0 +1,1 @@
+﻿{"pattern": ["hi"], "conditions": [], "type": "minecraft:crafting_shaped", "result": {"item": "spartanfire:throwing_knife_fire_dragonsteel"}, "key": {"i": {"item": "iceandfire:dragonsteel_fire_ingot"}, "h": {"item": "spartanfire:witherbone_handle", "data": 0}}}

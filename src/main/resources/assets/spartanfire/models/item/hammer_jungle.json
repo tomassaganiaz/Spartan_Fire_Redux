@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/hammer_jungle"
+	},
+	"parent": "spartanweaponry:item/hammer_wood"
+}

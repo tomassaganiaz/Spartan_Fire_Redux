@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/ice_dragonsteel_battleaxe"
+	},
+	"parent": "spartanweaponry:item/battleaxe_wood"
+}

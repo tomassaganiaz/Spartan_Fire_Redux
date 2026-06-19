@@ -1,0 +1,33 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+out/
+
+# Gradle
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Runtime
+run/
+
+# Libraries
+libs/*.jar
+!libs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp / misc
+*.xcf
+src/Crafteos de DragonSteel/
+*.log
+*.tmp

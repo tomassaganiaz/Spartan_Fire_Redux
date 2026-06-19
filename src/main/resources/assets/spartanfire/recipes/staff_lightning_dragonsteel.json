@@ -1,0 +1,8 @@
+﻿{
+  "pattern": ["  i", " p ", "i  "],
+  "conditions": [],
+  "type": "minecraft:crafting_shaped",
+  "result": {"item": "spartanfire:staff_lightning_dragonsteel"},
+  "key": {
+    "i": {"item": "iceandfire:dragonsteel_lightning_ingot"},
+    "p": {"item": "spartanfire:witherbone_pole", "data": 0}}}

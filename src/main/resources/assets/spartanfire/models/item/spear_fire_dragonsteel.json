@@ -1,0 +1,6 @@
+﻿{
+	"textures": {
+		"layer0": "spartanfire:items/fire_dragonsteel_spear"
+	},
+	"parent": "spartanweaponry:item/spear_wood"
+}

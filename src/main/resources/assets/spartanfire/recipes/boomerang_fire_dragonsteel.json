@@ -1,0 +1,1 @@
+﻿{"pattern": ["iww", "w  ", "w  "], "conditions": [], "type": "minecraft:crafting_shaped", "result": {"item": "spartanfire:boomerang_fire_dragonsteel"}, "key": {"i": {"item": "iceandfire:dragonsteel_fire_ingot"}, "w": {"ore": "plankWood", "type": "forge:ore_dict"}}}

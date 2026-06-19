@@ -1,0 +1,8 @@
+﻿{
+  "pattern": [" i", "ii", "ip"],
+  "conditions": [],
+  "type": "minecraft:crafting_shaped",
+  "result": {"item": "spartanfire:halberd_fire_dragonsteel"},
+  "key": {
+    "i": {"item": "iceandfire:dragonsteel_fire_ingot"},
+    "p": {"item": "spartanfire:witherbone_pole", "data": 0}}}
